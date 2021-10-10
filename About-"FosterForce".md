@@ -8,5 +8,6 @@ Both Hope’s Here and TLBD only work with dogs but our long term vision is to s
 
 Find more of our design research here: https://miro.com/app/board/o9J_lUPKdDg=/
 
-Product Managers: Maggie Larkin and Steph Wolfram
+Product Managers: Maggie Larkin and Steph Wolfram  
 Product Designer: Patrick Bagley
+Product Developers: probably you, the person reading this!

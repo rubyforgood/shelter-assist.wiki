@@ -7,3 +7,6 @@ We imagine a system that fosters don’t need to create a password for to provid
 Both Hope’s Here and TLBD only work with dogs but our long term vision is to scale this software to more rescues and keep building out helpful features to cover more scenarios. 
 
 Find more of our design research here: https://miro.com/app/board/o9J_lUPKdDg=/
+
+Product Managers: Maggie Larkin and Steph Wolfram
+Product Designer: Patrick Bagley

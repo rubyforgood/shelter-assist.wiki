@@ -19,5 +19,5 @@ Includes
 
 ## Team
 Product Managers: Maggie Larkin and Steph Wolfram  
-Product Designer: Patrick Bagley
+Product Designer: Patrick Bagley  
 Product Developers: Jim Gay, Chris Zimmerman, Kayla Webb, Peter Cho, Ian Bulmer, Ali Topalogu, and probably you, the person reading this!
